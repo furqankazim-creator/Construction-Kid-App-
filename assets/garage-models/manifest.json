@@ -1,0 +1,366 @@
+{
+  "generator": "Built-in imagegen",
+  "promptTemplate": "Use case: scientific-educational. Generate a single accurate product-style illustration of the {model}, {appearance}. Match this exact real model’s recognizable nose, roofline, lights, wheels and body shape. Show it from a near-side front three-quarter view facing left, camera around hood height. Complete vehicle, centered, wide composition with generous transparent margins, realistic proportions and crisp paint detail. Isolated on genuinely transparent background, no floor, no people, no lettering overlays, no extra vehicle. Consistent studio light and visual scale for a children's vehicle encyclopedia.",
+  "models": [
+    {
+      "model": "Toyota Corolla Sedan",
+      "file": "sedans-01.png",
+      "appearance": "in silver"
+    },
+    {
+      "model": "Toyota Camry",
+      "file": "sedans-02.png",
+      "appearance": "in metallic blue"
+    },
+    {
+      "model": "Honda Civic Sedan",
+      "file": "sedans-03.png",
+      "appearance": "in white"
+    },
+    {
+      "model": "Honda Accord",
+      "file": "sedans-04.png",
+      "appearance": "in graphite"
+    },
+    {
+      "model": "Hyundai Elantra",
+      "file": "sedans-05.png",
+      "appearance": "in red"
+    },
+    {
+      "model": "Kia K5",
+      "file": "sedans-06.png",
+      "appearance": "in silver"
+    },
+    {
+      "model": "Nissan Sentra",
+      "file": "sedans-07.png",
+      "appearance": "in blue"
+    },
+    {
+      "model": "Volkswagen Jetta",
+      "file": "sedans-08.png",
+      "appearance": "in charcoal"
+    },
+    {
+      "model": "Mazda3 Sedan",
+      "file": "sedans-09.png",
+      "appearance": "in pearl white"
+    },
+    {
+      "model": "BMW 3 Series Sedan",
+      "file": "sedans-10.png",
+      "appearance": "in deep blue"
+    },
+    {
+      "model": "Mercedes-Benz C-Class Sedan",
+      "file": "sedans-11.png",
+      "appearance": "in silver"
+    },
+    {
+      "model": "Lexus ES",
+      "file": "sedans-12.png",
+      "appearance": "in dark green"
+    },
+    {
+      "model": "Lamborghini Revuelto",
+      "file": "sports-01.png",
+      "appearance": "in orange"
+    },
+    {
+      "model": "Lamborghini Huracán STO",
+      "file": "sports-02.png",
+      "appearance": "in deep green"
+    },
+    {
+      "model": "McLaren 750S",
+      "file": "sports-03.png",
+      "appearance": "in papaya orange"
+    },
+    {
+      "model": "McLaren Artura",
+      "file": "sports-04.png",
+      "appearance": "in metallic blue"
+    },
+    {
+      "model": "Ferrari 296 GTB",
+      "file": "sports-05.png",
+      "appearance": "in red"
+    },
+    {
+      "model": "Ferrari Roma",
+      "file": "sports-06.png",
+      "appearance": "in silver"
+    },
+    {
+      "model": "Porsche 911 GT3",
+      "file": "sports-07.png",
+      "appearance": "in blue"
+    },
+    {
+      "model": "Chevrolet Corvette Stingray",
+      "file": "sports-08.png",
+      "appearance": "in yellow"
+    },
+    {
+      "model": "Nissan GT-R",
+      "file": "sports-09.png",
+      "appearance": "in white"
+    },
+    {
+      "model": "Audi R8 V10",
+      "file": "sports-10.png",
+      "appearance": "in graphite"
+    },
+    {
+      "model": "Aston Martin Vantage",
+      "file": "sports-11.png",
+      "appearance": "in green"
+    },
+    {
+      "model": "Lotus Emira",
+      "file": "sports-12.png",
+      "appearance": "in turquoise"
+    },
+    {
+      "model": "Toyota RAV4",
+      "file": "suvs-01.png",
+      "appearance": "in silver"
+    },
+    {
+      "model": "Honda CR-V",
+      "file": "suvs-02.png",
+      "appearance": "in metallic blue"
+    },
+    {
+      "model": "Hyundai Tucson",
+      "file": "suvs-03.png",
+      "appearance": "in white"
+    },
+    {
+      "model": "Kia Telluride",
+      "file": "suvs-04.png",
+      "appearance": "in graphite"
+    },
+    {
+      "model": "Toyota Highlander",
+      "file": "suvs-05.png",
+      "appearance": "in red"
+    },
+    {
+      "model": "Ford Explorer",
+      "file": "suvs-06.png",
+      "appearance": "in silver"
+    },
+    {
+      "model": "Chevrolet Suburban",
+      "file": "suvs-07.png",
+      "appearance": "in blue"
+    },
+    {
+      "model": "Jeep Wrangler",
+      "file": "suvs-08.png",
+      "appearance": "in charcoal"
+    },
+    {
+      "model": "Ford Bronco",
+      "file": "suvs-09.png",
+      "appearance": "in pearl white"
+    },
+    {
+      "model": "Land Rover Defender 110",
+      "file": "suvs-10.png",
+      "appearance": "in deep blue"
+    },
+    {
+      "model": "Mercedes-Benz G-Class",
+      "file": "suvs-11.png",
+      "appearance": "in silver"
+    },
+    {
+      "model": "Lamborghini Urus",
+      "file": "suvs-12.png",
+      "appearance": "in dark green"
+    },
+    {
+      "model": "Toyota Prius",
+      "file": "hybrids-01.png",
+      "appearance": "in silver"
+    },
+    {
+      "model": "Toyota Prius Plug-in Hybrid",
+      "file": "hybrids-02.png",
+      "appearance": "in metallic blue"
+    },
+    {
+      "model": "Toyota Camry Hybrid",
+      "file": "hybrids-03.png",
+      "appearance": "in white"
+    },
+    {
+      "model": "Toyota RAV4 Hybrid",
+      "file": "hybrids-04.png",
+      "appearance": "in graphite"
+    },
+    {
+      "model": "Toyota Highlander Hybrid",
+      "file": "hybrids-05.png",
+      "appearance": "in red"
+    },
+    {
+      "model": "Toyota Sienna",
+      "file": "hybrids-06.png",
+      "appearance": "in silver"
+    },
+    {
+      "model": "Honda Accord Hybrid",
+      "file": "hybrids-07.png",
+      "appearance": "in blue"
+    },
+    {
+      "model": "Honda Civic Hybrid Sedan",
+      "file": "hybrids-08.png",
+      "appearance": "in charcoal"
+    },
+    {
+      "model": "Honda CR-V Hybrid",
+      "file": "hybrids-09.png",
+      "appearance": "in pearl white"
+    },
+    {
+      "model": "Hyundai Tucson Hybrid",
+      "file": "hybrids-10.png",
+      "appearance": "in deep blue"
+    },
+    {
+      "model": "Ford Maverick Hybrid",
+      "file": "hybrids-11.png",
+      "appearance": "in silver"
+    },
+    {
+      "model": "Chrysler Pacifica Plug-in Hybrid",
+      "file": "hybrids-12.png",
+      "appearance": "in dark green"
+    },
+    {
+      "model": "Ford Police Interceptor Utility",
+      "file": "police-01.png",
+      "appearance": "in a generic white and dark-blue police fleet livery, with appropriate small red and blue emergency lamps, no department names"
+    },
+    {
+      "model": "Dodge Charger Pursuit",
+      "file": "police-02.png",
+      "appearance": "in a generic white and dark-blue police fleet livery, with appropriate small red and blue emergency lamps, no department names"
+    },
+    {
+      "model": "Chevrolet Tahoe PPV",
+      "file": "police-03.png",
+      "appearance": "in a generic white and dark-blue police fleet livery, with appropriate small red and blue emergency lamps, no department names"
+    },
+    {
+      "model": "Dodge Durango Pursuit",
+      "file": "police-04.png",
+      "appearance": "in a generic white and dark-blue police fleet livery, with appropriate small red and blue emergency lamps, no department names"
+    },
+    {
+      "model": "Ford F-150 Police Responder",
+      "file": "police-05.png",
+      "appearance": "in a generic white and dark-blue police fleet livery, with appropriate small red and blue emergency lamps, no department names"
+    },
+    {
+      "model": "Chevrolet Silverado PPV",
+      "file": "police-06.png",
+      "appearance": "in a generic white and dark-blue police fleet livery, with appropriate small red and blue emergency lamps, no department names"
+    },
+    {
+      "model": "Chevrolet Blazer EV PPV",
+      "file": "police-07.png",
+      "appearance": "in a generic white and dark-blue police fleet livery, with appropriate small red and blue emergency lamps, no department names"
+    },
+    {
+      "model": "Ford F-150 Lightning Pro SSV",
+      "file": "police-08.png",
+      "appearance": "in a generic white and dark-blue police fleet livery, with appropriate small red and blue emergency lamps, no department names"
+    },
+    {
+      "model": "Ford Crown Victoria Police Interceptor",
+      "file": "police-09.png",
+      "appearance": "in a generic white and dark-blue police fleet livery, with appropriate small red and blue emergency lamps, no department names"
+    },
+    {
+      "model": "Ford Police Interceptor Sedan",
+      "file": "police-10.png",
+      "appearance": "in a generic white and dark-blue police fleet livery, with appropriate small red and blue emergency lamps, no department names"
+    },
+    {
+      "model": "BMW R 1300 RT-P",
+      "file": "police-11.png",
+      "appearance": "in a generic white and dark-blue police fleet livery, with appropriate small red and blue emergency lamps, no department names"
+    },
+    {
+      "model": "Harley-Davidson Road Glide Police",
+      "file": "police-12.png",
+      "appearance": "in a generic white and dark-blue police fleet livery, with appropriate small red and blue emergency lamps, no department names"
+    },
+    {
+      "model": "Volkswagen Golf GTI",
+      "file": "body-styles-01.png",
+      "appearance": "in silver"
+    },
+    {
+      "model": "MINI Cooper 2 Door",
+      "file": "body-styles-02.png",
+      "appearance": "in metallic blue"
+    },
+    {
+      "model": "Honda Civic Hatchback",
+      "file": "body-styles-03.png",
+      "appearance": "in white"
+    },
+    {
+      "model": "Subaru Outback",
+      "file": "body-styles-04.png",
+      "appearance": "in graphite"
+    },
+    {
+      "model": "Volvo V60 Cross Country",
+      "file": "body-styles-05.png",
+      "appearance": "in red"
+    },
+    {
+      "model": "Audi RS 6 Avant",
+      "file": "body-styles-06.png",
+      "appearance": "in silver"
+    },
+    {
+      "model": "Toyota GR86",
+      "file": "body-styles-07.png",
+      "appearance": "in blue"
+    },
+    {
+      "model": "Ford Mustang Convertible",
+      "file": "body-styles-08.png",
+      "appearance": "in charcoal"
+    },
+    {
+      "model": "Mazda MX-5 Miata",
+      "file": "body-styles-09.png",
+      "appearance": "in pearl white"
+    },
+    {
+      "model": "Honda Odyssey",
+      "file": "body-styles-10.png",
+      "appearance": "in deep blue"
+    },
+    {
+      "model": "Kia Carnival",
+      "file": "body-styles-11.png",
+      "appearance": "in silver"
+    },
+    {
+      "model": "Ford Ranger",
+      "file": "body-styles-12.png",
+      "appearance": "in dark green"
+    }
+  ]
+}

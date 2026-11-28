@@ -1,0 +1,1576 @@
+{
+  "VEHICLES": [
+    {
+      "name": "Dump Truck",
+      "art": "dump",
+      "color": "#F5821F",
+      "bg": "#FFF3DF",
+      "purpose": "Carries heavy loads of gravel and soil, then tips them out.",
+      "look": "It is a big truck with a bright orange box at the back and a yellow cab at the front. The box is full of gravel! It tips up to pour the gravel out. Count the 3 big black wheels you can see.",
+      "parts": [
+        "Yellow cab",
+        "Orange tipper box",
+        "Gravel load",
+        "3 big wheels"
+      ],
+      "see": "On roads and building sites, carrying stones."
+    },
+    {
+      "name": "Crane",
+      "art": "crane",
+      "color": "#4D96FF",
+      "bg": "#EAF2FF",
+      "purpose": "Lifts heavy loads high up to build tall buildings.",
+      "look": "It is a blue truck with a very long yellow arm. The arm goes high up into the sky, and a hook hangs down on a rope, holding a wooden box.",
+      "parts": [
+        "Long yellow arm",
+        "Hook on a rope",
+        "Wooden box",
+        "Wheels"
+      ],
+      "see": "High above a building site."
+    },
+    {
+      "name": "Concrete Mixer Truck",
+      "art": "mixer",
+      "color": "#00B8A9",
+      "bg": "#E6FFFB",
+      "purpose": "Spins round and round to keep concrete soft.",
+      "look": "It is a truck with a big round drum on its back. The drum has stripes and spins round and round. Its cab is shiny and bright.",
+      "parts": [
+        "Spinning drum",
+        "Yellow cab",
+        "Wheels",
+        "Drum mouth"
+      ],
+      "see": "Pouring grey concrete for roads and walls."
+    },
+    {
+      "name": "Excavator",
+      "art": "excavator",
+      "color": "#D99600",
+      "bg": "#FFF6DE",
+      "purpose": "Digs in the soil and scoops earth away.",
+      "look": "It is a yellow digger with a very long arm and a big scoop at the end. Its cab can turn round and round, and it moves on wide tracks, not wheels.",
+      "parts": [
+        "Long arm",
+        "Bucket / scoop",
+        "Turning cab",
+        "Wide tracks"
+      ],
+      "see": "Digging the first holes for new buildings."
+    },
+    {
+      "name": "Bulldozer",
+      "art": "bulldozer",
+      "color": "#C46A00",
+      "bg": "#FFF6DE",
+      "purpose": "Pushes soil and makes the ground flat.",
+      "look": "It is a strong yellow machine with a wide, flat blade at the front. It has a big cab on top and moves slowly on wide tracks.",
+      "parts": [
+        "Wide blade",
+        "Wide tracks",
+        "Cab",
+        "Engine"
+      ],
+      "see": "Flattening land before building starts."
+    },
+    {
+      "name": "Loader",
+      "art": "loader",
+      "color": "#E07B00",
+      "bg": "#FFF3DF",
+      "purpose": "Scoops up gravel and soil and loads it into a truck.",
+      "look": "It is a yellow loader with a big scoop at the front. Strong arms lift the scoop up high, and it rolls along on big wheels.",
+      "parts": [
+        "Front scoop",
+        "Lifting arms",
+        "Cab",
+        "Big wheels"
+      ],
+      "see": "Loading trucks at a building site."
+    }
+  ],
+  "QUIZ_ITEMS": [
+    {
+      "name": "Dump Truck",
+      "art": "dump",
+      "correct": true,
+      "note": "Yes! A Dump Truck carries gravel and soil on a construction site."
+    },
+    {
+      "name": "Crane Truck",
+      "art": "crane",
+      "correct": true,
+      "note": "Yes! A Crane Truck lifts heavy loads high up."
+    },
+    {
+      "name": "Concrete Mixer Truck",
+      "art": "mixer",
+      "correct": true,
+      "note": "Yes! A Concrete Mixer Truck brings concrete to the site."
+    },
+    {
+      "name": "Ambulance",
+      "art": "ambulance",
+      "correct": false,
+      "note": "That's an Ambulance. It helps sick people — it does not work on a construction site. Try again!"
+    },
+    {
+      "name": "Police Car",
+      "art": "police",
+      "correct": false,
+      "note": "That's a Police Car. Police cars keep our roads safe. Try again!"
+    },
+    {
+      "name": "Blue Car",
+      "art": "car",
+      "correct": false,
+      "note": "That's a Blue Car for driving on the road. Try again!"
+    },
+    {
+      "name": "Sailboat",
+      "art": "sailboat",
+      "correct": false,
+      "note": "That's a Sailboat. Sailboats float on water! Try again!"
+    },
+    {
+      "name": "Fire Rescue Truck",
+      "art": "fire",
+      "correct": false,
+      "note": "That's a Fire Rescue Truck. It puts out fires. Try again!"
+    },
+    {
+      "name": "Motorcycle",
+      "art": "moto",
+      "correct": false,
+      "note": "That's a Motorcycle for the road. Try again!"
+    }
+  ],
+  "WORDS": [
+    {
+      "word": "Transport",
+      "meaning": "To carry things from one place to another",
+      "color": "#F5821F"
+    },
+    {
+      "word": "Construction",
+      "meaning": "Building something new",
+      "color": "#4D96FF"
+    },
+    {
+      "word": "Heavy",
+      "meaning": "Very big and hard to lift",
+      "color": "#00B8A9"
+    },
+    {
+      "word": "Concrete",
+      "meaning": "A grey mix used to build strong walls and roads",
+      "color": "#FF8FAB"
+    },
+    {
+      "word": "Gravel",
+      "meaning": "Small stones",
+      "color": "#B57E00"
+    },
+    {
+      "word": "Loads",
+      "meaning": "Things a truck carries",
+      "color": "#F5821F"
+    },
+    {
+      "word": "Shallow",
+      "meaning": "Not deep",
+      "color": "#4D96FF"
+    },
+    {
+      "word": "Digging",
+      "meaning": "Making a hole in the soil",
+      "color": "#00B8A9"
+    },
+    {
+      "word": "Soil",
+      "meaning": "The ground we dig in",
+      "color": "#8A5A2B"
+    },
+    {
+      "word": "Remove",
+      "meaning": "To take away",
+      "color": "#06D6A0"
+    }
+  ],
+  "MATERIALS": [
+    {
+      "label": "📦 Cardboard",
+      "name": "cardboard"
+    },
+    {
+      "label": "🧱 LEGO",
+      "name": "LEGO"
+    },
+    {
+      "label": "♻️ Recyclable material",
+      "name": "recyclable material"
+    },
+    {
+      "label": "🍾 Bottle corks",
+      "name": "bottle corks"
+    },
+    {
+      "label": "🏠 Household items",
+      "name": "household items"
+    }
+  ],
+  "PARTS_VEHICLES": [
+    {
+      "key": "dump",
+      "name": "Dump Truck",
+      "art": "dump",
+      "color": "#F5821F",
+      "bg": "#FFF3DF",
+      "parts": [
+        {
+          "name": "Cab",
+          "looks": "The front box with shiny windows and a door.",
+          "does": "The driver sits here and drives the truck.",
+          "x": 27,
+          "y": 44
+        },
+        {
+          "name": "Tipper Box",
+          "looks": "The big open box at the back.",
+          "does": "It carries gravel and soil, then tips up to drop them out.",
+          "x": 68,
+          "y": 48
+        },
+        {
+          "name": "Wheels",
+          "looks": "3 big black round wheels you can see on this side.",
+          "does": "They help the truck move and carry a heavy load.",
+          "x": 54,
+          "y": 78
+        },
+        {
+          "name": "Hydraulic Lift",
+          "looks": "A strong arm under the box.",
+          "does": "It lifts the box up so the load falls out.",
+          "x": 47,
+          "y": 68
+        },
+        {
+          "name": "Headlights",
+          "looks": "Two bright round lights at the front.",
+          "does": "They help the driver see at night.",
+          "x": 11,
+          "y": 60
+        },
+        {
+          "name": "Tyre",
+          "looks": "A big black rubber ring around the wheel, with bumpy tread lines. The tyre is the black rubber ring, the wheel is the hard round part inside it, with a hub in the middle.",
+          "does": "It grips the road so the truck does not slip, and it carries the heavy load softly. The bumpy tread helps it grip.",
+          "x": 84,
+          "y": 78
+        },
+        {
+          "name": "Interior — Inside the Cab",
+          "looks": "Inside the cab — a steering wheel, a driver's seat, a dashboard with lights and numbers, pedals for feet, and a gear stick.",
+          "does": "The driver turns the wheel, presses the pedals, and drives the truck.",
+          "x": 18,
+          "y": 36
+        },
+        {
+          "name": "Side Mirror",
+          "looks": "A small black mirror on the side of the cab.",
+          "does": "The driver looks in it to see behind and beside the truck.",
+          "x": 14,
+          "y": 42
+        },
+        {
+          "name": "Windshield Wiper",
+          "looks": "A thin black arm on the front window.",
+          "does": "It wipes rain and dirt off the window so the driver can see.",
+          "x": 24,
+          "y": 40
+        }
+      ]
+    },
+    {
+      "key": "crane",
+      "name": "Crane Truck",
+      "art": "crane",
+      "color": "#4D96FF",
+      "bg": "#EAF2FF",
+      "parts": [
+        {
+          "name": "Boom / Long Arm",
+          "looks": "A very tall, long yellow arm that goes high in the sky.",
+          "does": "It lifts heavy things high up.",
+          "x": 55,
+          "y": 30
+        },
+        {
+          "name": "Hook",
+          "looks": "A strong metal hook.",
+          "does": "It holds the load so the crane can lift it.",
+          "x": 85,
+          "y": 52
+        },
+        {
+          "name": "Cable",
+          "looks": "A strong rope from the arm to the hook.",
+          "does": "It moves the hook up and down.",
+          "x": 85,
+          "y": 29
+        },
+        {
+          "name": "Cab",
+          "looks": "The driver's box with windows.",
+          "does": "The driver sits here and moves the crane.",
+          "x": 62,
+          "y": 60
+        },
+        {
+          "name": "Outriggers",
+          "looks": "Strong legs that come out from the sides.",
+          "does": "They keep the crane steady so it does not fall over.",
+          "x": 28,
+          "y": 76
+        },
+        {
+          "name": "Tyre",
+          "looks": "A big black rubber ring around the wheel, with bumpy tread lines. The tyre is the black rubber ring, the wheel is the hard round part inside it, with a hub in the middle.",
+          "does": "It grips the road and carries the heavy crane. The bumpy tread helps it grip so it does not slip.",
+          "x": 72,
+          "y": 78
+        },
+        {
+          "name": "Interior — Inside the Cab",
+          "looks": "Inside the cab — a steering wheel, a driver's seat, a dashboard, and levers and buttons.",
+          "does": "The driver drives the truck and uses the levers and buttons to move the crane arm and hook.",
+          "x": 68,
+          "y": 54
+        },
+        {
+          "name": "Side Mirror",
+          "looks": "A small black mirror on the side of the cab.",
+          "does": "The driver looks in it to see behind.",
+          "x": 56,
+          "y": 57
+        },
+        {
+          "name": "Indicator Light",
+          "looks": "A small orange light at the front.",
+          "does": "It blinks to tell others the truck is turning.",
+          "x": 88,
+          "y": 64
+        }
+      ]
+    },
+    {
+      "key": "mixer",
+      "name": "Concrete Mixer Truck",
+      "art": "mixer",
+      "color": "#00B8A9",
+      "bg": "#E6FFFB",
+      "parts": [
+        {
+          "name": "Drum",
+          "looks": "A big round drum on the back, with stripes.",
+          "does": "It spins round and round to keep the concrete soft.",
+          "x": 60,
+          "y": 36
+        },
+        {
+          "name": "Chute",
+          "looks": "A slide at the back of the drum.",
+          "does": "The wet concrete slides down it to the ground.",
+          "x": 86,
+          "y": 42
+        },
+        {
+          "name": "Cab",
+          "looks": "The front box with shiny windows.",
+          "does": "The driver sits here and drives the truck.",
+          "x": 25,
+          "y": 41
+        },
+        {
+          "name": "Wheels",
+          "looks": "Big black round wheels.",
+          "does": "They help the truck move with its heavy drum.",
+          "x": 53,
+          "y": 79
+        },
+        {
+          "name": "Hopper",
+          "looks": "A funnel opening at the top of the drum.",
+          "does": "Concrete goes in here.",
+          "x": 87,
+          "y": 22
+        },
+        {
+          "name": "Tyre",
+          "looks": "A big black rubber ring around the wheel, with bumpy tread lines. The tyre is the black rubber ring, the wheel is the hard round part inside it, with a hub in the middle.",
+          "does": "It grips the road and carries the heavy drum. The bumpy tread helps it grip so it does not slip.",
+          "x": 74,
+          "y": 79
+        },
+        {
+          "name": "Interior — Inside the Cab",
+          "looks": "Inside the cab — a steering wheel, a driver's seat, a dashboard, and buttons.",
+          "does": "The driver drives the truck and presses buttons that spin the drum.",
+          "x": 18,
+          "y": 33
+        },
+        {
+          "name": "Side Mirror",
+          "looks": "A small black mirror on the side of the cab.",
+          "does": "The driver looks in it to see behind.",
+          "x": 13,
+          "y": 37
+        },
+        {
+          "name": "Windshield Wiper",
+          "looks": "A thin black arm on the front window.",
+          "does": "It wipes rain off so the driver can see.",
+          "x": 23,
+          "y": 37
+        }
+      ]
+    },
+    {
+      "key": "excavator",
+      "name": "Excavator",
+      "art": "excavator",
+      "color": "#D99600",
+      "bg": "#FFF6DE",
+      "parts": [
+        {
+          "name": "Boom Arm",
+          "looks": "A long strong arm.",
+          "does": "It moves up and down to dig.",
+          "x": 60,
+          "y": 22
+        },
+        {
+          "name": "Bucket / Scoop",
+          "looks": "A big metal scoop with teeth at the end of the arm.",
+          "does": "It digs the soil and scoops it away.",
+          "x": 85,
+          "y": 71
+        },
+        {
+          "name": "Cab",
+          "looks": "A glass box that turns round.",
+          "does": "The driver sits here and turns to dig all around.",
+          "x": 27,
+          "y": 45
+        },
+        {
+          "name": "Tracks",
+          "looks": "Two wide black tracks, not wheels.",
+          "does": "They help the digger move on mud and rough ground.",
+          "x": 27,
+          "y": 82
+        },
+        {
+          "name": "Counterweight",
+          "looks": "A heavy round part at the back.",
+          "does": "It keeps the digger steady when the arm lifts soil.",
+          "x": 8,
+          "y": 58
+        },
+        {
+          "name": "Tyre — No Tyres, Tracks Instead!",
+          "looks": "This digger has NO tyres — it has wide black tracks instead of tyres and wheels.",
+          "does": "The tracks grip mud and rough ground and help the digger move.",
+          "x": 48,
+          "y": 82
+        },
+        {
+          "name": "Interior — Inside the Cab",
+          "looks": "Inside the turning glass cab — a driver's seat, two levers like joysticks, pedals, and windows all around.",
+          "does": "The driver sits here, moves the levers, and can see the digging all around.",
+          "x": 20,
+          "y": 36
+        },
+        {
+          "name": "Side Mirror",
+          "looks": "A small black mirror on the side of the glass cab.",
+          "does": "The driver looks in it to see behind.",
+          "x": 17,
+          "y": 41
+        },
+        {
+          "name": "Work Light",
+          "looks": "A small bright light on the cab.",
+          "does": "It lights up the digging place so the driver can see at night.",
+          "x": 33,
+          "y": 27
+        }
+      ]
+    },
+    {
+      "key": "bulldozer",
+      "name": "Bulldozer",
+      "art": "bulldozer",
+      "color": "#C46A00",
+      "bg": "#FFF6DE",
+      "parts": [
+        {
+          "name": "Blade",
+          "looks": "A wide flat metal plate at the front.",
+          "does": "It pushes soil and makes the ground flat.",
+          "x": 75,
+          "y": 60
+        },
+        {
+          "name": "Tracks",
+          "looks": "Two wide black tracks.",
+          "does": "They help the bulldozer move on rough ground.",
+          "x": 34,
+          "y": 75
+        },
+        {
+          "name": "Cab",
+          "looks": "A strong box with windows on top.",
+          "does": "The driver sits here, safe and high up.",
+          "x": 41,
+          "y": 33
+        },
+        {
+          "name": "Push Arms",
+          "looks": "Two strong arms from the body to the blade.",
+          "does": "They hold the blade and push it.",
+          "x": 64,
+          "y": 73
+        },
+        {
+          "name": "Engine Hood",
+          "looks": "The big box at the front under the cab.",
+          "does": "The engine inside makes the bulldozer go.",
+          "x": 43,
+          "y": 57
+        },
+        {
+          "name": "Tyre — No Tyres, Tracks Instead!",
+          "looks": "This bulldozer has NO tyres — it has wide black tracks instead of tyres and wheels.",
+          "does": "The tracks grip rough ground and help it push soil.",
+          "x": 56,
+          "y": 75
+        },
+        {
+          "name": "Interior — Inside the Cab",
+          "looks": "Inside the cab — a driver's seat, steering levers, a dashboard, and pedals.",
+          "does": "The driver sits here, moves the levers, presses the pedals, and drives the bulldozer.",
+          "x": 34,
+          "y": 26
+        },
+        {
+          "name": "Side Mirror",
+          "looks": "A small black mirror on the side of the cab.",
+          "does": "The driver looks in it to see behind.",
+          "x": 31,
+          "y": 31
+        },
+        {
+          "name": "Work Light",
+          "looks": "A small bright light on the cab.",
+          "does": "It lights up the ground so the driver can see.",
+          "x": 49,
+          "y": 22
+        }
+      ]
+    },
+    {
+      "key": "loader",
+      "name": "Loader",
+      "art": "loader",
+      "color": "#E07B00",
+      "bg": "#FFF3DF",
+      "parts": [
+        {
+          "name": "Bucket / Scoop",
+          "looks": "A big wide scoop at the front.",
+          "does": "It scoops up gravel and soil.",
+          "x": 79,
+          "y": 22
+        },
+        {
+          "name": "Lift Arms",
+          "looks": "Two strong arms that hold the bucket.",
+          "does": "They lift the bucket up high.",
+          "x": 64,
+          "y": 43
+        },
+        {
+          "name": "Cab",
+          "looks": "A glass box in the middle.",
+          "does": "The driver sits here and drives the loader.",
+          "x": 40,
+          "y": 39
+        },
+        {
+          "name": "Wheels",
+          "looks": "Four big black wheels.",
+          "does": "They help the loader move and carry a heavy scoop.",
+          "x": 61,
+          "y": 77
+        },
+        {
+          "name": "Body / Engine",
+          "looks": "The strong middle part of the loader.",
+          "does": "It holds the engine that makes the loader go.",
+          "x": 22,
+          "y": 58
+        },
+        {
+          "name": "Tyre",
+          "looks": "A big black rubber ring around the wheel, with bumpy tread lines. The tyre is the black rubber ring, the wheel is the hard round part inside it, with a hub in the middle.",
+          "does": "It grips the ground and carries the heavy scoop. The bumpy tread helps it grip so it does not slip.",
+          "x": 78,
+          "y": 77
+        },
+        {
+          "name": "Interior — Inside the Cab",
+          "looks": "Inside the glass cab — a steering wheel, a driver's seat, a dashboard, and levers.",
+          "does": "The driver drives the loader and uses the levers that lift the bucket up.",
+          "x": 33,
+          "y": 31
+        },
+        {
+          "name": "Side Mirror",
+          "looks": "A small black mirror on the side of the cab.",
+          "does": "The driver looks in it to see behind.",
+          "x": 31,
+          "y": 35
+        },
+        {
+          "name": "Windshield Wiper",
+          "looks": "A thin black arm on the front window.",
+          "does": "It wipes rain off so the driver can see.",
+          "x": 41,
+          "y": 35
+        }
+      ]
+    },
+    {
+      "key": "ambulance",
+      "name": "Ambulance",
+      "art": "ambulance",
+      "color": "#E05260",
+      "bg": "#FFECEC",
+      "group": "other",
+      "see": "On roads, rushing to help sick people.",
+      "note": "🚑 The Ambulance is a helper vehicle — it does not work on a construction site.",
+      "parts": [
+        {
+          "name": "Siren Lights",
+          "looks": "Flashing red and blue lights on top.",
+          "does": "They flash and make a loud sound so cars move out of the way.",
+          "x": 57,
+          "y": 14
+        },
+        {
+          "name": "Cab",
+          "looks": "The front box with windows.",
+          "does": "The driver sits here and drives fast to help.",
+          "x": 60,
+          "y": 38
+        },
+        {
+          "name": "Patient Area",
+          "looks": "A big box at the back with a bed inside.",
+          "does": "A sick person lies here while helpers look after them.",
+          "x": 37,
+          "y": 55
+        },
+        {
+          "name": "Rear Doors",
+          "looks": "Big doors at the back.",
+          "does": "They open so helpers can put a stretcher inside.",
+          "x": 11,
+          "y": 56
+        },
+        {
+          "name": "Wheels",
+          "looks": "Four black round wheels.",
+          "does": "They help the ambulance move fast.",
+          "x": 73,
+          "y": 78
+        },
+        {
+          "name": "Tyre",
+          "looks": "A black rubber ring around the wheel, with bumpy tread lines. The tyre is the black rubber ring, the wheel is the hard round part inside it, with a hub in the middle.",
+          "does": "It grips the road so the ambulance can go fast and safe, even in rain. The bumpy tread helps it grip.",
+          "x": 28,
+          "y": 78
+        },
+        {
+          "name": "Interior — Inside the Cab",
+          "looks": "Inside the cab — a steering wheel, a driver's seat, a dashboard, and a radio.",
+          "does": "The driver drives fast to help, and uses the radio to talk to the hospital.",
+          "x": 67,
+          "y": 30
+        },
+        {
+          "name": "Side Mirror",
+          "looks": "A small black mirror on the side.",
+          "does": "The driver looks in it to see behind.",
+          "x": 52,
+          "y": 34
+        },
+        {
+          "name": "Windshield Wiper",
+          "looks": "A thin black arm on the front window.",
+          "does": "It wipes rain off so the driver can see.",
+          "x": 61,
+          "y": 35
+        }
+      ]
+    },
+    {
+      "key": "police",
+      "name": "Police Car",
+      "art": "police",
+      "color": "#4D96FF",
+      "bg": "#EAF2FF",
+      "group": "other",
+      "see": "On roads, keeping people safe.",
+      "note": "🚓 The Police Car is a helper vehicle — it does not work on a construction site.",
+      "parts": [
+        {
+          "name": "Light Bar",
+          "looks": "Red and blue flashing lights on top.",
+          "does": "It flashes so everyone knows the police are here.",
+          "x": 40,
+          "y": 17
+        },
+        {
+          "name": "Siren",
+          "looks": "A loud wailing sound.",
+          "does": "It tells cars to move out of the way.",
+          "x": 55,
+          "y": 17
+        },
+        {
+          "name": "Cab / Seats",
+          "looks": "Seats inside with a steering wheel.",
+          "does": "The police officer sits here and drives.",
+          "x": 47,
+          "y": 38
+        },
+        {
+          "name": "Wheels",
+          "looks": "Four black round wheels.",
+          "does": "They help the police car move fast.",
+          "x": 73,
+          "y": 79
+        },
+        {
+          "name": "Radio",
+          "looks": "A small box with a speaker.",
+          "does": "The officer talks to other police officers on it.",
+          "x": 40,
+          "y": 56
+        },
+        {
+          "name": "Tyre",
+          "looks": "A black rubber ring around the wheel, with bumpy tread lines. The tyre is the black rubber ring, the wheel is the hard round part inside it, with a hub in the middle.",
+          "does": "It grips the road so the police car can go fast and stop safely. The bumpy tread helps it grip.",
+          "x": 24,
+          "y": 79
+        },
+        {
+          "name": "Interior — Inside the Car",
+          "looks": "Inside the car — a steering wheel, the police officer's seat, a dashboard, a radio, and buttons.",
+          "does": "The officer drives the car and presses the buttons for the lights and siren.",
+          "x": 38,
+          "y": 30
+        },
+        {
+          "name": "Side Mirror",
+          "looks": "A small black mirror on the side.",
+          "does": "The officer looks in it to see behind.",
+          "x": 59,
+          "y": 33
+        },
+        {
+          "name": "Windshield Wiper",
+          "looks": "A thin black arm on the front window.",
+          "does": "It wipes rain off so the officer can see.",
+          "x": 67,
+          "y": 33
+        }
+      ]
+    },
+    {
+      "key": "car",
+      "name": "Blue Car",
+      "art": "car",
+      "color": "#1E88C7",
+      "bg": "#EAF2FF",
+      "group": "other",
+      "see": "On roads, taking families places.",
+      "note": "🚙 The Blue Car is for roads — it does not work on a construction site.",
+      "parts": [
+        {
+          "name": "Steering Wheel",
+          "looks": "A round wheel inside.",
+          "does": "The driver turns it to turn the car.",
+          "x": 57,
+          "y": 40
+        },
+        {
+          "name": "Seats",
+          "looks": "Soft seats inside.",
+          "does": "People sit here on a trip.",
+          "x": 33,
+          "y": 40
+        },
+        {
+          "name": "Wheels",
+          "looks": "Four black round wheels.",
+          "does": "They help the car roll along the road.",
+          "x": 73,
+          "y": 78
+        },
+        {
+          "name": "Headlights",
+          "looks": "Two bright lights at the front.",
+          "does": "They help the driver see at night.",
+          "x": 89,
+          "y": 62
+        },
+        {
+          "name": "Doors",
+          "looks": "Doors on the sides with windows.",
+          "does": "People open them to get in and out.",
+          "x": 52,
+          "y": 62
+        },
+        {
+          "name": "Tyre",
+          "looks": "A black rubber ring around the wheel, with bumpy tread lines. The tyre is the black rubber ring, the wheel is the hard round part inside it, with a hub in the middle.",
+          "does": "It grips the road so the car does not slip. The bumpy tread helps it grip.",
+          "x": 24,
+          "y": 78
+        },
+        {
+          "name": "Interior — Inside the Car",
+          "looks": "Inside the car — a steering wheel, soft seats for the family, a dashboard, pedals, and a gear stick.",
+          "does": "The driver turns the wheel, presses the pedals, and drives the car.",
+          "x": 44,
+          "y": 32
+        },
+        {
+          "name": "Side Mirror",
+          "looks": "A small black mirror on the side of the door.",
+          "does": "The driver looks in it to see behind.",
+          "x": 63,
+          "y": 37
+        },
+        {
+          "name": "Door Handle",
+          "looks": "A small handle on the door.",
+          "does": "You pull it to open the door.",
+          "x": 48,
+          "y": 54
+        }
+      ]
+    },
+    {
+      "key": "sailboat",
+      "name": "Sailboat",
+      "art": "sailboat",
+      "color": "#00B8A9",
+      "bg": "#E6FFFB",
+      "group": "other",
+      "see": "On water, in a lake or the sea.",
+      "note": "⛵ The Sailboat is for water — it does not work on a construction site.",
+      "parts": [
+        {
+          "name": "Sail",
+          "looks": "A big white and blue cloth.",
+          "does": "It catches the wind and pushes the boat.",
+          "x": 62,
+          "y": 35
+        },
+        {
+          "name": "Mast",
+          "looks": "A very tall pole in the middle.",
+          "does": "It holds the sail up high.",
+          "x": 49,
+          "y": 32
+        },
+        {
+          "name": "Hull",
+          "looks": "The long boat body that sits in the water.",
+          "does": "It floats and carries people.",
+          "x": 50,
+          "y": 78
+        },
+        {
+          "name": "Rudder",
+          "looks": "A flat part under the back of the boat.",
+          "does": "It steers the boat left and right.",
+          "x": 25,
+          "y": 80
+        },
+        {
+          "name": "Deck",
+          "looks": "The flat floor of the boat.",
+          "does": "People stand and sit here.",
+          "x": 58,
+          "y": 66
+        },
+        {
+          "name": "Tyre — No Tyres, It Floats!",
+          "looks": "This boat has NO tyres and NO wheels — it floats on water, it does not drive on roads.",
+          "does": "The hull floats on the water and the wind in the sail pushes the boat along.",
+          "x": 72,
+          "y": 84
+        },
+        {
+          "name": "Interior — Inside the Boat",
+          "looks": "Inside the boat — a steering wheel called the helm, benches to sit on, ropes, and a small cabin below the deck.",
+          "does": "The sailor steers with the helm, sits on the benches, and rests in the small cabin.",
+          "x": 72,
+          "y": 60
+        },
+        {
+          "name": "Flag",
+          "looks": "A small colourful flag at the top of the mast.",
+          "does": "It shows which way the wind is blowing.",
+          "x": 50,
+          "y": 8
+        },
+        {
+          "name": "Life Ring",
+          "looks": "A round orange ring on the side of the boat.",
+          "does": "If someone falls in the water, they hold it to float.",
+          "x": 70,
+          "y": 71
+        }
+      ]
+    },
+    {
+      "key": "fire",
+      "name": "Fire Rescue Truck",
+      "art": "fire",
+      "color": "#E05252",
+      "bg": "#FFECEC",
+      "group": "other",
+      "see": "On roads, rushing to stop a fire.",
+      "note": "🚒 The Fire Rescue Truck is a helper vehicle — it does not work on a construction site.",
+      "parts": [
+        {
+          "name": "Ladder",
+          "looks": "A very long ladder on top.",
+          "does": "Firefighters climb up high to reach a fire.",
+          "x": 38,
+          "y": 20
+        },
+        {
+          "name": "Hose",
+          "looks": "A long thick tube.",
+          "does": "Water comes out of it to stop the fire.",
+          "x": 32,
+          "y": 45
+        },
+        {
+          "name": "Cab",
+          "looks": "A big red box with windows at the front.",
+          "does": "Firefighters sit here and drive to the fire.",
+          "x": 66,
+          "y": 40
+        },
+        {
+          "name": "Wheels",
+          "looks": "Big black round wheels.",
+          "does": "They help the fire truck move fast.",
+          "x": 74,
+          "y": 80
+        },
+        {
+          "name": "Siren Lights",
+          "looks": "Flashing red lights on top.",
+          "does": "They flash and make a loud sound so cars move out of the way.",
+          "x": 69,
+          "y": 18
+        },
+        {
+          "name": "Tyre",
+          "looks": "A big black rubber ring around the wheel, with bumpy tread lines. The tyre is the black rubber ring, the wheel is the hard round part inside it, with a hub in the middle.",
+          "does": "It grips the road so the fire truck can go fast and stop safely. The bumpy tread helps it grip.",
+          "x": 24,
+          "y": 80
+        },
+        {
+          "name": "Interior — Inside the Cab",
+          "looks": "Inside the cab — a steering wheel, firefighters' seats, a dashboard, a radio, and buttons.",
+          "does": "Firefighters drive to the fire and press the buttons for the siren and lights.",
+          "x": 59,
+          "y": 32
+        },
+        {
+          "name": "Side Mirror",
+          "looks": "A small black mirror on the side of the red cab.",
+          "does": "The driver looks in it to see behind.",
+          "x": 57,
+          "y": 35
+        },
+        {
+          "name": "Windshield Wiper",
+          "looks": "A thin black arm on the front window.",
+          "does": "It wipes rain and smoke off so the driver can see.",
+          "x": 67,
+          "y": 35
+        }
+      ]
+    },
+    {
+      "key": "moto",
+      "name": "Motorcycle",
+      "art": "moto",
+      "color": "#D96A08",
+      "bg": "#FFF3DF",
+      "group": "other",
+      "see": "On roads.",
+      "note": "🏍️ The Motorcycle is for roads — it does not work on a construction site.",
+      "parts": [
+        {
+          "name": "Handlebars",
+          "looks": "Two handles at the front.",
+          "does": "The rider holds them and turns to steer.",
+          "x": 56,
+          "y": 17
+        },
+        {
+          "name": "Wheels",
+          "looks": "Two black round wheels, one at the front and one at the back.",
+          "does": "They help the motorcycle roll along.",
+          "x": 76,
+          "y": 71
+        },
+        {
+          "name": "Seat",
+          "looks": "A long black seat.",
+          "does": "The rider sits here.",
+          "x": 34,
+          "y": 38
+        },
+        {
+          "name": "Engine",
+          "looks": "A metal box in the middle, under the seat.",
+          "does": "It makes the motorcycle go.",
+          "x": 48,
+          "y": 62
+        },
+        {
+          "name": "Headlight",
+          "looks": "One bright round light at the front.",
+          "does": "It helps the rider see at night.",
+          "x": 77,
+          "y": 32
+        },
+        {
+          "name": "Tyre",
+          "looks": "Two black rubber rings, one on the front wheel and one on the back wheel, with bumpy tread lines. The tyre is the black rubber ring, the wheel is the hard round part inside it, with a hub in the middle.",
+          "does": "The tread grips the road so the motorcycle does not slip.",
+          "x": 22,
+          "y": 71
+        },
+        {
+          "name": "Interior — The Rider's Place",
+          "looks": "This bike has no cab inside — the rider's place is the seat, the handlebars, a small speedometer, and mirrors.",
+          "does": "The rider sits on the seat, steers with the handlebars, the speedometer shows how fast it goes, and the mirrors help the rider see behind.",
+          "x": 42,
+          "y": 28
+        },
+        {
+          "name": "Rear Mirror",
+          "looks": "A small mirror on the handlebars.",
+          "does": "The rider looks in it to see behind.",
+          "x": 62,
+          "y": 11
+        },
+        {
+          "name": "Indicator Light",
+          "looks": "A small orange light at the front and back.",
+          "does": "It blinks to tell others the motorcycle is turning.",
+          "x": 82,
+          "y": 40
+        }
+      ]
+    },
+    {
+      "key": "sedan",
+      "name": "Sedan",
+      "art": "sedan",
+      "color": "#357ADB",
+      "bg": "#E4F0FF",
+      "category": "road",
+      "purpose": "Carries passengers and keeps luggage in a separate trunk.",
+      "look": "This blue sedan has four doors, a low roof, and a short deck behind its rear window.",
+      "see": "On neighborhood streets and highways.",
+      "build": "Make a long body with a low cabin. Add four wheels and a separate trunk lid.",
+      "fact": "A sedan’s rear window stays in place when you open the trunk.",
+      "parts": [
+        {
+          "name": "Trunk",
+          "looks": "A flat lid sits behind the rear window.",
+          "does": "Open the lid to reach a separate space for luggage.",
+          "x": 86,
+          "y": 48
+        },
+        {
+          "name": "Wheels",
+          "looks": "Dark rubber tyres surround the shiny wheel hubs.",
+          "does": "The tyres grip the road while the wheels turn.",
+          "x": 31,
+          "y": 65
+        },
+        {
+          "name": "Headlights",
+          "looks": "Clear lamps sit at the front corners.",
+          "does": "They light the road when it gets dark.",
+          "x": 16,
+          "y": 52
+        },
+        {
+          "name": "Windshield",
+          "looks": "A wide sheet of glass slants in front of the driver.",
+          "does": "It gives the driver a clear view while keeping wind outside.",
+          "x": 38,
+          "y": 36
+        },
+        {
+          "name": "Passenger Door",
+          "looks": "A panel with a handle beneath the side window.",
+          "does": "It opens so passengers can climb in and out.",
+          "x": 51,
+          "y": 52
+        },
+        {
+          "name": "Side Mirror",
+          "looks": "A small mirror sticks out beside the front window.",
+          "does": "It helps the driver check alongside and behind the car.",
+          "x": 46,
+          "y": 41
+        },
+        {
+          "name": "Tail Lights",
+          "looks": "Small red lamps sit at the back.",
+          "does": "They help people behind see the vehicle in the dark.",
+          "x": 92,
+          "y": 43
+        },
+        {
+          "name": "Brakes",
+          "looks": "Brake parts sit behind the wheel hubs.",
+          "does": "They slow the turning wheels so the car can stop.",
+          "x": 81,
+          "y": 63
+        },
+        {
+          "name": "Seat Belts",
+          "looks": "Strong straps sit inside the cabin.",
+          "does": "They help hold passengers safely in their seats.",
+          "x": 63,
+          "y": 38
+        }
+      ]
+    },
+    {
+      "key": "hybrid",
+      "name": "Hybrid Hatchback",
+      "art": "hybrid",
+      "color": "#078676",
+      "bg": "#DBF9F0",
+      "category": "road",
+      "purpose": "Uses a gasoline engine and an electric motor to help move the car.",
+      "look": "This teal hatchback has a sloping rear door that opens with the rear window.",
+      "see": "On city streets and highways.",
+      "build": "Build a short car with a sloped hatch. Put a paper battery and engine inside your model.",
+      "fact": "Many hybrids save some energy in the battery when they slow down. That is called regenerative braking.",
+      "parts": [
+        {
+          "name": "Rear Hatch",
+          "looks": "The sloped back door includes the rear window.",
+          "does": "It swings up so you can load bags.",
+          "x": 88,
+          "y": 37
+        },
+        {
+          "name": "Engine",
+          "looks": "The gasoline engine is under the front hood.",
+          "does": "It can power the car and help charge the battery.",
+          "x": 22,
+          "y": 48
+        },
+        {
+          "name": "Electric Motor",
+          "looks": "The motor is hidden near the front wheels on this example.",
+          "does": "It uses electricity to help turn the wheels.",
+          "x": 28,
+          "y": 53
+        },
+        {
+          "name": "Hybrid Battery",
+          "looks": "This example carries its battery beneath the rear seats.",
+          "does": "It stores electricity for the motor.",
+          "x": 67,
+          "y": 56
+        },
+        {
+          "name": "Wheels",
+          "looks": "Dark rubber tyres surround the shiny wheel hubs.",
+          "does": "The tyres grip the road while the wheels turn.",
+          "x": 34,
+          "y": 67
+        },
+        {
+          "name": "Headlights",
+          "looks": "Clear lamps sit at the front corners.",
+          "does": "They light the road when it gets dark.",
+          "x": 17,
+          "y": 52
+        },
+        {
+          "name": "Windshield",
+          "looks": "A wide sheet of glass slants in front of the driver.",
+          "does": "It gives the driver a clear view while keeping wind outside.",
+          "x": 39,
+          "y": 34
+        },
+        {
+          "name": "Passenger Door",
+          "looks": "A panel with a handle beneath the side window.",
+          "does": "It opens so passengers can climb in and out.",
+          "x": 53,
+          "y": 53
+        },
+        {
+          "name": "Tail Lights",
+          "looks": "Small red lamps sit at the back.",
+          "does": "They help people behind see the vehicle in the dark.",
+          "x": 92,
+          "y": 41
+        }
+      ]
+    },
+    {
+      "key": "suv",
+      "name": "Family SUV",
+      "art": "suv",
+      "color": "#B75520",
+      "bg": "#FFEBDC",
+      "category": "road",
+      "purpose": "Carries families, their bags, and sports gear.",
+      "look": "This orange SUV has a tall cabin, roof rails, and a wide rear door.",
+      "see": "On streets, highways, and in family parking lots.",
+      "build": "Build a tall cabin with room for passengers. Add a liftgate and two rails along the roof.",
+      "fact": "SUV stands for sport utility vehicle. SUVs come in different sizes.",
+      "parts": [
+        {
+          "name": "Liftgate",
+          "looks": "The whole back door has a window and a handle.",
+          "does": "It swings up to open a wide space for bags.",
+          "x": 88,
+          "y": 37
+        },
+        {
+          "name": "Roof Rails",
+          "looks": "Two narrow bars run along the roof.",
+          "does": "They can hold a rack for carrying things such as bikes.",
+          "x": 57,
+          "y": 20
+        },
+        {
+          "name": "Wheels",
+          "looks": "Dark rubber tyres surround the shiny wheel hubs.",
+          "does": "The tyres grip the road while the wheels turn.",
+          "x": 34,
+          "y": 66
+        },
+        {
+          "name": "Headlights",
+          "looks": "Clear lamps sit at the front corners.",
+          "does": "They light the road when it gets dark.",
+          "x": 18,
+          "y": 50
+        },
+        {
+          "name": "Windshield",
+          "looks": "A wide sheet of glass slants in front of the driver.",
+          "does": "It gives the driver a clear view while keeping wind outside.",
+          "x": 36,
+          "y": 35
+        },
+        {
+          "name": "Passenger Door",
+          "looks": "A panel with a handle beneath the side window.",
+          "does": "It opens so passengers can climb in and out.",
+          "x": 51,
+          "y": 51
+        },
+        {
+          "name": "Side Mirror",
+          "looks": "A small mirror sticks out beside the front window.",
+          "does": "It helps the driver check alongside and behind the car.",
+          "x": 48,
+          "y": 39
+        },
+        {
+          "name": "Seat Belts",
+          "looks": "Strong straps sit inside the cabin.",
+          "does": "They help hold passengers safely in their seats.",
+          "x": 61,
+          "y": 38
+        },
+        {
+          "name": "Tail Lights",
+          "looks": "Small red lamps sit at the back.",
+          "does": "They help people behind see the vehicle in the dark.",
+          "x": 92,
+          "y": 43
+        }
+      ]
+    },
+    {
+      "key": "police_suv",
+      "name": "Police SUV",
+      "art": "police_suv",
+      "color": "#385D9B",
+      "bg": "#E8EEFF",
+      "category": "emergency",
+      "purpose": "Carries officers and equipment such as first aid bags and traffic cones.",
+      "look": "This blue and white police SUV has a tall cabin, a roof light bar, and a liftgate.",
+      "see": "Near police stations and where officers are helping.",
+      "build": "Make a tall vehicle with a rear door. Add a paper light bar and draw a shield on the side.",
+      "fact": "The liftgate gives officers a wide opening to reach their equipment.",
+      "parts": [
+        {
+          "name": "Roof Light Bar",
+          "looks": "A red and blue row of lamps sits above the roof.",
+          "does": "It helps officers signal to other road users during an emergency.",
+          "x": 58,
+          "y": 20
+        },
+        {
+          "name": "Liftgate",
+          "looks": "The whole back door has a window and a handle.",
+          "does": "It swings up to open a wide space for bags.",
+          "x": 87,
+          "y": 44
+        },
+        {
+          "name": "Radio",
+          "looks": "A small speaker and microphone sit inside the dashboard area.",
+          "does": "Officers can talk with their team while working.",
+          "x": 40,
+          "y": 40
+        },
+        {
+          "name": "Wheels",
+          "looks": "Dark rubber tyres surround the shiny wheel hubs.",
+          "does": "The tyres grip the road while the wheels turn.",
+          "x": 35,
+          "y": 66
+        },
+        {
+          "name": "Headlights",
+          "looks": "Clear lamps sit at the front corners.",
+          "does": "They light the road when it gets dark.",
+          "x": 23,
+          "y": 51
+        },
+        {
+          "name": "Windshield",
+          "looks": "A wide sheet of glass slants in front of the driver.",
+          "does": "It gives the driver a clear view while keeping wind outside.",
+          "x": 42,
+          "y": 34
+        },
+        {
+          "name": "Passenger Door",
+          "looks": "A panel with a handle beneath the side window.",
+          "does": "It opens so passengers can climb in and out.",
+          "x": 55,
+          "y": 51
+        },
+        {
+          "name": "Side Mirror",
+          "looks": "A small mirror sticks out beside the front window.",
+          "does": "It helps the driver check alongside and behind the car.",
+          "x": 49,
+          "y": 40
+        },
+        {
+          "name": "Tail Lights",
+          "looks": "Small red lamps sit at the back.",
+          "does": "They help people behind see the vehicle in the dark.",
+          "x": 92,
+          "y": 46
+        }
+      ]
+    },
+    {
+      "key": "police_bike",
+      "name": "Police Motorcycle",
+      "art": "police_bike",
+      "color": "#435B82",
+      "bg": "#E8EEFF",
+      "category": "emergency",
+      "purpose": "Carries a police officer who helps manage traffic and can guide parades.",
+      "look": "This blue and white touring motorcycle has two wheels, warning lights, and storage boxes.",
+      "see": "On roads during traffic duty and at community events.",
+      "build": "Make a narrow body with two wheels. Add a clear paper windscreen, two small storage boxes, and a cardboard stand.",
+      "fact": "A motorcycle officer wears a helmet and protective riding gear.",
+      "parts": [
+        {
+          "name": "Windscreen",
+          "looks": "A clear shield sits above the front lamp.",
+          "does": "It moves some of the wind up past the rider.",
+          "x": 31,
+          "y": 23
+        },
+        {
+          "name": "Handlebars",
+          "looks": "Two grips sit just behind the windscreen.",
+          "does": "The rider holds them to steer and use the controls.",
+          "x": 43,
+          "y": 36
+        },
+        {
+          "name": "Warning Lights",
+          "looks": "Small colored lamps sit near the front.",
+          "does": "They help the officer signal to people nearby.",
+          "x": 24,
+          "y": 34
+        },
+        {
+          "name": "Headlight",
+          "looks": "A clear lamp sits on the front fairing.",
+          "does": "It helps the rider see the road.",
+          "x": 24,
+          "y": 44
+        },
+        {
+          "name": "Front Wheel",
+          "looks": "A round rubber tyre touches the road at the front.",
+          "does": "It turns as the bike rolls and helps steer.",
+          "x": 24,
+          "y": 71
+        },
+        {
+          "name": "Engine",
+          "looks": "A metal unit sits low between the wheels.",
+          "does": "It makes power to turn the rear wheel.",
+          "x": 47,
+          "y": 66
+        },
+        {
+          "name": "Rider Seat",
+          "looks": "A dark padded seat sits behind the handlebars.",
+          "does": "It supports the rider.",
+          "x": 60,
+          "y": 48
+        },
+        {
+          "name": "Panniers",
+          "looks": "Storage boxes sit on each side of the rear wheel.",
+          "does": "They carry tools and supplies.",
+          "x": 79,
+          "y": 50
+        },
+        {
+          "name": "Rear Wheel",
+          "looks": "A second tyre sits under the storage boxes.",
+          "does": "Power from the engine turns it to move the bike.",
+          "x": 72,
+          "y": 72
+        }
+      ]
+    },
+    {
+      "key": "sports-coupe",
+      "art": "sports-coupe",
+      "name": "Sports Coupe",
+      "color": "#B52B37",
+      "bg": "#FFE8EA",
+      "category": "road",
+      "purpose": "Carries a driver and passenger in a low car built to steer and brake precisely.",
+      "look": "This red coupe has two long doors, a fixed low roof, and wide tyres.",
+      "see": "On roads and at car shows.",
+      "build": "Make a low cardboard body with two long doors, wide wheels, and a short trunk lid.",
+      "fact": "The brake disc spins with the wheel. When you brake, pads squeeze the disc to slow the car.",
+      "parts": [
+        {
+          "name": "Fixed Roof",
+          "looks": "A low curved panel runs over the seats.",
+          "does": "It covers the cabin and keeps out the weather.",
+          "x": 55,
+          "y": 23
+        },
+        {
+          "name": "Coupe Door",
+          "looks": "One long door stretches beneath the side window.",
+          "does": "It swings open so passengers can get in and out.",
+          "x": 56,
+          "y": 54
+        },
+        {
+          "name": "Front Wheel",
+          "looks": "A dark tyre wraps around a shiny wheel.",
+          "does": "The tyre grips the road as the wheel rolls and steers.",
+          "x": 34,
+          "y": 67
+        },
+        {
+          "name": "Brake Disc",
+          "looks": "A metal circle sits behind the spokes.",
+          "does": "Pads press against the disc to slow the wheel.",
+          "x": 35,
+          "y": 64
+        },
+        {
+          "name": "Headlight",
+          "looks": "A clear lamp sits above the front bumper.",
+          "does": "It lights the road when it gets dark.",
+          "x": 19,
+          "y": 52
+        },
+        {
+          "name": "Bonnet",
+          "looks": "The red panel in front of the windshield can open.",
+          "does": "It covers the engine on this example.",
+          "x": 24,
+          "y": 47
+        },
+        {
+          "name": "Windshield",
+          "looks": "A wide sheet of glass slopes down toward the bonnet.",
+          "does": "It helps the driver see ahead while keeping out the wind.",
+          "x": 41,
+          "y": 36
+        },
+        {
+          "name": "Side Mirror",
+          "looks": "A small red housing sticks out beside the window.",
+          "does": "It helps the driver see beside and behind the car.",
+          "x": 55,
+          "y": 43
+        },
+        {
+          "name": "Tail Light",
+          "looks": "A red lamp sits at the back corner.",
+          "does": "It makes the car easier to see from behind.",
+          "x": 91,
+          "y": 47
+        }
+      ]
+    }
+  ]
+}

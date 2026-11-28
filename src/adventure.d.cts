@@ -1,0 +1,14 @@
+import type {Progress} from './progress.cjs';
+export type WordCard={id:string;word:string;meaning:string;color:string;art:string};
+export type MatchQuestion={id:string;word:string;prompt:string;answer:string;choices:string[]};
+export type Stage={id:string;world:string;title:string;art:string}&({kind:'words';cards:WordCard[]}|{kind:'match';questions:MatchQuestion[]});
+export const stages:Stage[];
+export function items(s:Stage):(WordCard|MatchQuestion)[];
+export function itemKey(s:Stage,item:{id:string}):string;
+export function completedItems(p:Progress,s:Stage):number;
+export function isComplete(p:Progress,s:Stage):boolean;
+export function isUnlocked(p:Progress,index:number):boolean;
+export function nextStage(p:Progress):number;
+export function completedStages(p:Progress):number;
+export function recordItem(p:Progress,stageId:string,itemId:string,answer?:string):Progress;
+export function restoreAdventure(raw:unknown):{reviewed:string[];matched:string[]};

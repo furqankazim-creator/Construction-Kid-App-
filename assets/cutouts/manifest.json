@@ -1,0 +1,86 @@
+{
+  "generator": "Built-in imagegen",
+  "use_case": "background-extraction",
+  "prompt_template": "Remove ONLY the white studio backdrop to genuine transparent alpha. Preserve all opaque vehicle surfaces, colors, position, geometry, original 3:2 composition, and fixed educational part locations. Remove backdrop within gaps, preserving actual white paint, sails, stripes, headlights, and metal. No redesign, cropping, glow, outline, haze, text, or added content. Keep only a subtle original contact shadow.",
+  "assets": [
+    {
+      "key": "crane",
+      "generated": "/home/ababeel/.codex/generated_images/01a1ce49-69a7-7513-bc30-2eaa6d306aa8/exec-672eb6f7-42f5-41ce-8e85-541a7db111c1.png"
+    },
+    {
+      "key": "dump",
+      "generated": "/home/ababeel/.codex/generated_images/01a1ce49-69a7-7513-bc30-2eaa6d306aa8/exec-2d4c3c7d-83d9-4193-ae61-4314125f857d.png"
+    },
+    {
+      "key": "mixer",
+      "generated": "/home/ababeel/.codex/generated_images/01a1ce49-69a7-7513-bc30-2eaa6d306aa8/exec-5ccb18fd-1bd4-440b-b236-cdccf57c5330.png"
+    },
+    {
+      "key": "excavator",
+      "generated": "/home/ababeel/.codex/generated_images/01a1ce49-69a7-7513-bc30-2eaa6d306aa8/exec-b2498ef8-5033-48e9-b091-b4084b4bb87c.png"
+    },
+    {
+      "key": "bulldozer",
+      "generated": "/home/ababeel/.codex/generated_images/01a1ce49-69a7-7513-bc30-2eaa6d306aa8/exec-298dba08-e8ad-4a94-9be5-965caa9c98d9.png"
+    },
+    {
+      "key": "loader",
+      "generated": "/home/ababeel/.codex/generated_images/01a1ce49-69a7-7513-bc30-2eaa6d306aa8/exec-2cc7088b-c993-4e58-8e34-e1ac9ecf597f.png"
+    },
+    {
+      "key": "ambulance",
+      "generated": "/home/ababeel/.codex/generated_images/01a1ce49-69a7-7513-bc30-2eaa6d306aa8/exec-486983c1-ac05-4453-84c7-9ed9a154cfc0.png"
+    },
+    {
+      "key": "police",
+      "generated": "/home/ababeel/.codex/generated_images/01a1ce49-69a7-7513-bc30-2eaa6d306aa8/exec-5b86525a-5fb5-4b76-bc62-24f80392f44b.png"
+    },
+    {
+      "key": "car",
+      "generated": "/home/ababeel/.codex/generated_images/01a1ce49-69a7-7513-bc30-2eaa6d306aa8/exec-3acbccf5-58e7-492d-a546-eec46c4885a5.png"
+    },
+    {
+      "key": "sailboat",
+      "generated": "/home/ababeel/.codex/generated_images/01a1ce49-69a7-7513-bc30-2eaa6d306aa8/exec-3ec03e11-4252-4374-8a87-79395b692e44.png"
+    },
+    {
+      "key": "fire",
+      "generated": "/home/ababeel/.codex/generated_images/01a1ce49-69a7-7513-bc30-2eaa6d306aa8/exec-b554f2f8-b08d-4de7-a887-62cd6a71bb72.png"
+    },
+    {
+      "key": "moto",
+      "generated": "/home/ababeel/.codex/generated_images/01a1ce49-69a7-7513-bc30-2eaa6d306aa8/exec-5765038a-e9b6-4989-b2ca-b84da283356d.png"
+    }
+  ],
+  "garage": {
+    "generator": "Built-in imagegen",
+    "prompt_template": "Use case: scientific-educational. Isolated {vehicle} for a children's vehicle parts app. Realistic vehicle proportions and believable glossy studio product rendering, clean readable shapes. Show full vehicle, facing LEFT, near-side profile with slight view of front and roof. Large subject with clear margins, transparent background, no floor or detached shadow, no typography, no brands, no people.",
+    "assets": [
+      {
+        "key": "sedan",
+        "vehicle": "blue four door sedan with a clearly separate rear trunk"
+      },
+      {
+        "key": "hybrid",
+        "vehicle": "teal modern five door hybrid hatchback with a short sloped hatch and a small leaf emblem on door"
+      },
+      {
+        "key": "suv",
+        "vehicle": "burnt orange family SUV with tall upright body and roof rails"
+      },
+      {
+        "key": "police_suv",
+        "vehicle": "white and dark blue police SUV with a single red and blue roof light bar and simple shield emblem on side"
+      },
+      {
+        "key": "police_bike",
+        "vehicle": "white dark blue police touring motorcycle with two wheels, windscreen, two rear storage panniers and small red blue warning lamps"
+      }
+    ]
+  },
+  "sports_coupe_cover": {
+    "generator": "Built-in imagegen",
+    "file": "sports-coupe.png",
+    "prompt": "Use case: scientific-educational. Isolated red two-door sports coupe for the cover of a children’s vehicle encyclopedia. Realistic proportions, low roof, short rear deck, glossy studio product render, full vehicle facing left in near-side profile with a slight view of front and roof. Transparent background, no floor, no detached shadow, no text, no branding, no people."
+  }
+}
